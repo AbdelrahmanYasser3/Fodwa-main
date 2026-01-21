@@ -1,0 +1,38 @@
+.AboutPage {
+  width: 100%;
+  max-width: 78rem;
+  margin: 0 auto;
+  background: none;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 768px) {
+  .AboutPage {
+    padding-bottom: 25rem !important;
+    margin-bottom: 20rem !important;
+  }
+}
+
+.AboutTop {
+  background: #eba0a833;
+  padding: 3rem 1.5rem 2rem 1.5rem;
+  text-align: center;
+  border-radius: 0;
+}
+
+.AboutDivider {
+  width: 100%;
+  height: 12px;
+  background: #f5f5f5;
+  border: none;
+  margin-bottom: 1rem;
+}
+
+.AboutBottom {
+  background: #fff;
+  padding: 2.5rem 1.5rem 2.5rem 2.5rem;
+  border-radius: 14px;
+  overflow: hidden;
+  text-align: left;
+}

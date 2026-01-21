@@ -1,0 +1,559 @@
+{
+  "about": {
+    "breadcrumbHome": "Home",
+    "breadcrumbAbout": "About us",
+    "iconAlt": "Info",
+    "title": "About us",
+    "subtitle": "Building the future with passion, innovation, and dedication",
+    "established": "Established in 2025",
+    "ourStoryTitle": "Our Story",
+    "ourStorySubtitle": "Our story is one of continuous growth and innovation:",
+    "ourStoryList": [
+      "We started as a small team with a big vision to make a difference in the industry",
+      "Our journey began with a simple idea: to create solutions that truly matter",
+      "Over the years, we've grown into a trusted partner for thousands of clients worldwide",
+      "Every milestone we've achieved has been driven by our commitment to excellence"
+    ],
+    "ourMissionTitle": "Our Mission",
+    "ourMissionSubtitle": "Our mission guides everything we do:",
+    "ourMissionList": [
+      "To empower individuals and businesses through innovative solutions",
+      "To create lasting value for our customers and community",
+      "To lead with integrity, transparency, and respect in everything we do",
+      "To continuously evolve and adapt to meet the changing needs of our clients"
+    ],
+    "ourValuesTitle": "Our Values",
+    "ourValuesSubtitle": "These core values define who we are:",
+    "ourValuesList": [
+      "Innovation: We constantly push boundaries to deliver cutting-edge solutions",
+      "Integrity: We believe in honest, ethical business practices",
+      "Excellence: We strive for the highest quality in everything we create",
+      "Collaboration: We work together with our clients as true partners"
+    ],
+    "whatWeDoTitle": "What We Do",
+    "whatWeDoSubtitle": "Here's what makes us stand out:",
+    "whatWeDoList": [
+      "Over 50,000 satisfied customers across 40+ countries",
+      "A diverse team of 200+ talented professionals",
+      "Industry-leading innovation with 15+ awards and recognitions",
+      "Committed to sustainable practices and social responsibility"
+    ],
+    "ourTeamTitle": "Our Team",
+    "ourTeamSubtitle": "Our team is our greatest asset:",
+    "ourTeamList": [
+      "Diverse perspectives from experts around the world",
+      "Passionate individuals dedicated to making a difference",
+      "Collaborative culture that fosters creativity and innovation",
+      "Continuous learning and professional development opportunities"
+    ],
+    "ourApproachTitle": "Our Approach",
+    "ourApproachSubtitle": "Our unique approach sets us apart:",
+    "ourApproachList": [
+      "Customer-first approach in every decision we make",
+      "Agile methodologies to deliver results faster",
+      "Data-driven insights to inform our strategies",
+      "Long-term partnerships built on trust and mutual success"
+    ],
+    "partnershipsTitle": "Partnerships",
+    "partnershipsSubtitle": "We believe in the power of collaboration:",
+    "partnershipsList": [
+      "We partner with leading organizations to amplify our impact",
+      "Strong relationships with industry leaders and innovators",
+      "Community engagement through various initiatives and programs",
+      "Supporting local businesses and startups in their growth journey"
+    ],
+    "getInTouchTitle": "Get In Touch",
+    "getInTouchSubtitle": "We'd love to hear from you:",
+    "getInTouchList": [
+      "Email us at: hello@ourcompany.com",
+      "Call us: +1 (555) 123-4567",
+      "Visit our office: 123 Innovation Street, Tech City, TC 12345",
+      "Follow us on social media for the latest updates"
+    ],
+    "lookingForwardTitle": "Looking Forward",
+    "lookingForwardSubtitle": "Looking ahead, we're focused on:",
+    "lookingForwardList": [
+      "Expanding our services to new markets and regions",
+      "Investing in emerging technologies and R&D",
+      "Building a more sustainable and eco-friendly operation",
+      "Creating opportunities for growth and development for our team"
+    ]
+  },
+  "common": {
+    "language": "English",
+    "arabic": "العربية",
+    "appName": "FODWA",
+    "close": "Close",
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "back": "Back",
+    "next": "Next",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "auth": {
+    "login": {
+      "title": "Login to FODWA",
+      "subtitle": "Enter your details below",
+      "email": "E-Mail",
+      "emailPlaceholder": "example@gmail.com",
+      "phoneNumber": "Phone Number",
+      "phonePlaceholder": "123456789",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••••••",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot Password",
+      "loginButton": "Login",
+      "noAccount": "You don't have an account?",
+      "signUp": "Sign up",
+      "orContinueWith": "Or continue with"
+    },
+    "signup": {
+      "title": "Sign Up to FODWA",
+      "subtitle": "Enter your details below",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "example@gmail.com",
+      "phoneNumber": "Phone Number",
+      "phonePlaceholder": "123456789",
+      "country": "Country",
+      "countryPlaceholder": "Select country",
+      "layoutCountryPlaceholder": "Search country...",
+      "city": "City",
+      "cityPlaceholder": "Select city",
+      "street": "Street",
+      "streetPlaceholder": "Enter street name",
+      "buildingNumber": "Building number",
+      "buildingNumberPlaceholder": "Enter building number",
+      "apartmentNumber": "Apartment number",
+      "apartmentNumberPlaceholder": "Enter apartment number",
+      "accountType": "Account type",
+      "accountTypePlaceholder": "Select account type",
+      "personalAccount": "Personal account",
+      "companyAccount": "Company account",
+      "gender": "Gender",
+      "genderPlaceholder": "Select gender",
+      "male": "Male",
+      "female": "Female",
+      "dateOfBirth": "Date of birth",
+      "generalJob": "Work field",
+      "generalJobPlaceholder": "Select Work field",
+      "searchGeneralJob": "Search field...",
+      "noJobTypeFound": "No job type found",
+      "specialization": "Specialization",
+      "selectGeneralJobFirst": "Select job type first",
+      "searchSpecialization": "Search specialization...",
+      "noSpecializationFound": "No specialization found",
+      "specializationPlaceholder": "Select specialization",
+      "skills": "Skills",
+      "skillsPlaceholder": "e.g., uxui, design, coding",
+      "businessSector": "Business Sector",
+      "businessSectorPlaceholder": "Select sector",
+      "taxNumber": "Tax number",
+      "taxNumberPlaceholder": "Enter tax number",
+      "servicesOffered": "Services Offered",
+      "servicesOfferedPlaceholder": "e.g., Consulting, Development, Design",
+      "password": "Password",
+      "passwordPlaceholder": "••••••••••••",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "••••••••••••",
+      "aboutMe": "About me",
+      "aboutMePlaceholder": "Tell us about yourself...",
+      "agreeToTerms": "I agree to the",
+      "termCondition": "Term condition",
+      "privacyPolicy": "Privacy policy",
+      "createAccount": "Create Account",
+      "signUpButton": "Sign Up",
+      "haveAccount": "Already have an account?",
+      "login": "Log in",
+      "required": "*",
+      "coverPhoto": "Upload cover photo",
+      "profilePicture": "Profile Picture",
+      "clickToChangeBanner": "Click to change banner"
+    },
+    "countries": {
+      "saudiArabia": "Saudi Arabia",
+      "uae": "United Arab Emirates",
+      "kuwait": "Kuwait",
+      "qatar": "Qatar",
+      "bahrain": "Bahrain",
+      "oman": "Oman"
+    },
+    "cities": {
+      "riyadh": "Riyadh",
+      "jeddah": "Jeddah",
+      "mecca": "Mecca",
+      "medina": "Medina",
+      "dammam": "Dammam",
+      "khobar": "Khobar"
+    },
+    "jobs": {
+      "engineer": "Engineer",
+      "designer": "Designer",
+      "developer": "Developer",
+      "manager": "Manager",
+      "other": "Other"
+    },
+    "specializations": {
+      "software": "Software Development",
+      "uxui": "UX/UI Design",
+      "marketing": "Marketing",
+      "sales": "Sales",
+      "other": "Other"
+    },
+    "sectors": {
+      "technology": "Technology",
+      "retail": "Retail",
+      "healthcare": "Healthcare",
+      "finance": "Finance",
+      "education": "Education",
+      "other": "Other"
+    },
+    "forgotPassword": {
+      "title": "Forgot Password",
+      "subtitle": "Enter your email address and we'll send you a code to reset your password",
+      "backToLogin": "Back to Login",
+      "email": "E-Mail",
+      "emailPlaceholder": "example@gmail.com",
+      "sendResetCode": "Send Reset Code",
+      "rememberPassword": "Remember your password?",
+      "login": "Login"
+    },
+    "otpVerification": {
+      "title": "OTP Verification",
+      "subtitle": "Enter the verification code we sent to",
+      "resendCode": "Resend code",
+      "verify": "Verify",
+      "didntReceive": "Didn't receive the code?"
+    },
+    "resetPassword": {
+      "title": "Reset Password",
+      "subtitle": "Enter your new password",
+      "newPassword": "New Password",
+      "newPasswordPlaceholder": "••••••••••••",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "••••••••••••",
+      "resetPassword": "Reset Password",
+      "passwordsMatch": "Passwords match",
+      "passwordsDontMatch": "Passwords don't match"
+    },
+    "success": {
+      "title": "Congratulations !",
+      "subtitle": "Password Updated",
+      "message": "Your password has been updated",
+      "loginButton": "Log in"
+    },
+    "tabs": {
+      "email": "E-Mail",
+      "phone": "Phone"
+    },
+    "social": {
+      "signInWithGoogle": "Sign in with Google",
+      "signInWithApple": "Sign in with Apple",
+      "continueAsGuest": "Continue as Guest",
+      "or": "OR"
+    }
+  },
+  "dashboard": {
+    "header": {
+      "searchPlaceholder": "Search products...",
+      "cart": "Cart",
+      "wishlist": "Wishlist",
+      "profile": "Profile"
+    },
+    "hero": {
+      "title": "Welcome to",
+      "titleBrand": "FODWA",
+      "description": "Discover amazing products at unbeatable prices. Shop the latest trends with fast delivery.",
+      "shopNow": "Shop Now",
+      "viewOffers": "View Offers"
+    },
+    "categories": {
+      "title": "Shop by Category",
+      "electronics": "Electronics",
+      "fashion": "Fashion",
+      "homeGarden": "Home & Garden",
+      "sports": "Sports",
+      "beauty": "Beauty",
+      "books": "Books"
+    },
+    "products": {
+      "featured": "Featured Products",
+      "viewAll": "View All",
+      "wirelessHeadphones": "Wireless Headphones",
+      "smartWatchPro": "Smart Watch Pro",
+      "laptopStand": "Laptop Stand",
+      "bluetoothSpeaker": "Bluetooth Speaker",
+      "reviews": "reviews",
+      "addToCart": "Add to Cart"
+    },
+    "features": {
+      "freeDelivery": "Free Delivery",
+      "freeDeliveryDesc": "On orders over $100",
+      "securePayment": "Secure Payment",
+      "securePaymentDesc": "100% secure checkout",
+      "support": "24/7 Support",
+      "supportDesc": "Dedicated support"
+    },
+    "footer": {
+      "description": "Your trusted e-commerce destination for quality products.",
+      "quickLinks": "Quick Links",
+      "aboutUs": "About Us",
+      "contact": "Contact",
+      "faqs": "FAQs",
+      "categories": "Categories",
+      "electronics": "Electronics",
+      "fashion": "Fashion",
+      "home": "Home",
+      "sports": "Sports",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "returns": "Returns",
+      "copyright": "© 2024 FODWA. All rights reserved."
+    }
+  },
+  "profile": {
+    "title": "Profile Settings",
+    "logout": "Logout",
+    "settings": {
+      "title": "Settings",
+      "personalInfo": "Personal Information",
+      "fullName": "Full Name",
+      "fullNamePlaceholder": "Your full name",
+      "email": "Email",
+      "emailPlaceholder": "your.email@example.com",
+      "phoneNumber": "Phone Number",
+      "phonePlaceholder": "+966 XXX XXX XXXX",
+      "address": "Address",
+      "addressPlaceholder": "Your address",
+      "city": "City",
+      "cityPlaceholder": "Your city",
+      "country": "Country",
+      "countryPlaceholder": "Your country",
+      "passwordSection": "Password & Security",
+      "currentPassword": "Current Password",
+      "currentPasswordPlaceholder": "Enter current password",
+      "newPassword": "New Password",
+      "newPasswordPlaceholder": "Enter new password",
+      "confirmPassword": "Confirm Password",
+      "confirmPasswordPlaceholder": "Confirm new password",
+      "saveChanges": "Save Changes"
+    },
+    "stats": {
+      "orders": "Orders",
+      "wishlist": "Wishlist",
+      "reviews": "Reviews"
+    }
+  },
+  "currency": {
+    "sar": "SAR",
+    "usd": "$"
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalidEmail": "Invalid email address",
+    "invalidPhone": "Invalid phone number",
+    "passwordTooShort": "Password must be at least 8 characters",
+    "passwordsDontMatch": "Passwords don't match"
+  },
+  "home": {
+    "welcomeTitle": "Welcome to FODWA",
+    "welcomeDescription": "Your all-in-one platform for shopping, booking, and connecting with the best markets, hotels, taxis, and more.",
+    "getStarted": "Get Started",
+    "shopMarketsTitle": "Shop Markets",
+    "shopMarketsDesc": "Find used, free, and new products, cars, and more.",
+    "bookHotelsTitle": "Book Hotels & Taxis",
+    "bookHotelsDesc": "Book hotels and taxis easily from your phone.",
+    "joinCommunityTitle": "Join the Community",
+    "joinCommunityDesc": "Sign up to connect, book, and enjoy exclusive features.",
+    "country": "Country",
+    "post": "Post",
+    "searchPlaceholder": "What are you looking for?",
+    "searchButton": "Search",
+    "usedProducts": "Used Products",
+    "freeProducts": "Free Products",
+    "cars": "Cars",
+    "realEstate": "Real Estate",
+    "hotels": "Hotels",
+    "taxi": "Taxi",
+    "aboutUs": "About Us",
+    "callUs": "Call Us",
+    "faq": "FAQ",
+    "privacyPolicy": "Privacy & Policy",
+    "termsConditions": "Terms & Conditions",
+    "subscribeTitle": "Subscribe with us to receive all that is new",
+    "email": "Email",
+    "subscription": "subscription",
+    "copyright": "© 2025 FODWA — All rights reserved"
+  },
+  "privacy": {
+    "iconAlt": "Privacy Policy Icon",
+    "title": "Privacy Policy",
+    "subtitle": "We are committed to protecting your privacy and personal data",
+    "lastUpdated": "Last updated: November 9, 2025",
+    "section1Title": "1. Information Collection",
+    "section1Subtitle": "We collect the following information when you use our services:",
+    "section1List": [
+      "Account information: Name, email address, phone number",
+      "Order information: Delivery address, payment details",
+      "Usage information: Browsing history, favorite products",
+      "Device information: Browser type, IP address, operating system"
+    ],
+    "section2Title": "2. Use of Information",
+    "section2Subtitle": "We utilize the collected information for various purposes:",
+    "section2List": [
+      "To provide and maintain our services effectively",
+      "To notify you about changes to our services",
+      "To allow you to participate in interactive features of our service when you choose to do so",
+      "To provide customer support and respond to inquiries"
+    ],
+    "section3Title": "3. Information Sharing",
+    "section3Subtitle": "We may share your information in the following scenarios:",
+    "section3List": [
+      "With service providers who assist us in operating our website",
+      "For compliance with legal obligations or to protect our rights",
+      "In connection with a business transfer or merger",
+      "With your consent or at your direction"
+    ],
+    "section4Title": "4. Data Security",
+    "section4Subtitle": "We take appropriate security measures to protect your information:",
+    "section4List": [
+      "Encryption of sensitive data during transmission",
+      "Regular security assessments and audits",
+      "Restricted access to personal information",
+      "Incident response plans for potential breaches"
+    ],
+    "section5Title": "5. User Rights",
+    "section5Subtitle": "You have specific rights regarding your information:",
+    "section5List": [
+      "Right to access your personal data",
+      "Right to request correction of inaccuracies",
+      "Right to request deletion of your data",
+      "Right to object to processing under certain circumstances"
+    ],
+    "section6Title": "6. Cookies and Tracking Technologies",
+    "section6Subtitle": "We use cookies and similar technologies to enhance your experience:",
+    "section6List": [
+      "Cookies to remember user preferences and settings",
+      "Analytics tools to track website performance",
+      "Advertising cookies to tailor marketing messages",
+      "You can manage your cookie preferences in your browser settings"
+    ],
+    "section7Title": "7. Changes to This Policy",
+    "section7Subtitle": "We may update our privacy policy from time to time:",
+    "section7List": [
+      "Notifications will be provided for significant changes",
+      "Your continued use of our services after changes constitute acceptance",
+      "The latest version will always be available on our website",
+      "Effective date of the latest update will be indicated"
+    ],
+    "section8Title": "8. Contact Us",
+    "section8Subtitle": "For any questions about this policy, please reach out:",
+    "section8List": [
+      "Customer support email: support@example.com",
+      "Phone number: +1 (555) 123-4567",
+      "Contact form available on our website",
+      "We aim to respond to inquiries promptly"
+    ],
+    "section9Title": "9. International Data Transfers",
+    "section9Subtitle": "We may transfer your information to other countries:",
+    "section9List": [
+      "Data protection laws may vary from one jurisdiction to another",
+      "We take steps to ensure adequate protections are in place",
+      "You consent to the transfer of your information by using our services",
+      "You have the right to inquire about data transfer details"
+    ]
+  },
+  "sidebar": {
+    "profileInformation": "Profile Information",
+    "personalDetails": "Personal Details",
+    "myOrder": "My Order",
+    "myBooking": "My Booking",
+    "myAddress": "My Address",
+    "paymentMethod": "Payment Method",
+    "howToBe": "How to BE ?",
+    "howToInfluencer": "How to become an Influencer in FODWA?",
+    "howToSeller": "How to become a Seller in New Market?",
+    "howToHotel": "How to add your Hotel in FODWA?",
+    "howToTaxi": "How to register your Taxi as a taxi in FODWA?",
+    "howToModel": "How to Become a Model on the FODWA?",
+    "howToPhotographer": "How to Become a Product & Advertising Photographer on the FODWA?",
+    "privacy": "Privacy",
+    "aboutUs": "About us",
+    "privacyPolicy": "Privacy Policy",
+    "helpSupport": "Help & Support",
+    "logout": "Log Out",
+    "name": "Minna Basim Abd Almenem",
+    "jobTitle": "UI/UX Designer"
+  },
+  "helpSupport": {
+    "breadcrumbHome": "Home",
+    "breadcrumbHelpSupport": "Help & Support",
+    "aiBadge": "AI-Powered Support",
+    "title": "Help & Support",
+    "subtitle": "We're here to help you 24/7 with our AI assistant and expert support team",
+    "feature1": "24/7 Available",
+    "feature2": "Instant Responses",
+    "feature3": "Expert Team",
+    "getInTouch": "Get In Touch",
+    "phoneSupport": "Phone Support",
+    "phoneNumber": "+43 676 320 5041",
+    "emailSupport": "Email Support",
+    "emailAddress": "mohammed.kudjar@gmail.com",
+    "liveChat": "Live Chat",
+    "liveChatDesc": "Chat with our AI assistant",
+    "startChat": "Start Chat",
+    "expertSupportTeam": "Expert Support Team",
+    "expertSupportDesc": "Ready to help you anytime",
+    "supportAssistant": "Support Assistant",
+    "onlineNow": "Online now",
+    "quickQuestions": "Quick questions:",
+    "quickTrackOrder": "Track my order",
+    "quickPaymentMethods": "Payment methods",
+    "quickShippingInfo": "Shipping info",
+    "quickReturnPolicy": "Return policy",
+    "botWelcome": "Hello! 👋 I'm your AI shopping assistant. I'm here to help you 24/7 with any questions about orders, shipping, returns, or anything else!",
+    "botWelcome2": "How can I assist you today?",
+    "botWelcomeTime": "5:00 AM",
+    "userSampleMessage": "I think 256GB will be enough. How much does it cost?",
+    "userSampleTime": "5:00 AM",
+    "inputPlaceholder": "message",
+    "send": "Send",
+    "commonQuestionsBadge": "Common Questions",
+    "faqTitle": "Frequently Asked Questions",
+    "faqDesc": "Find quick answers to the most common questions about our service",
+    "faqSearchPlaceholder": "What are you looking for?",
+    "faqSearch": "Search",
+    "faqs": [
+      {
+        "q": "How do I track my order?",
+        "a": "You can track your order by logging into your account and visiting the 'My Orders' section. Click on the specific order to see real-time tracking information with delivery updates."
+      },
+      {
+        "q": "What payment methods do you accept?",
+        "a": "We accept all major credit cards, PayPal, and other secure payment methods."
+      },
+      {
+        "q": "How long does shipping take?",
+        "a": "Shipping times depend on your location and the shipping method selected. Most orders are delivered within 3-7 business days."
+      },
+      {
+        "q": "What is your return policy?",
+        "a": "You can return most items within 30 days of delivery. Please see our Return Policy page for details."
+      },
+      {
+        "q": "How do I cancel my order?",
+        "a": "To cancel your order, go to 'My Orders', select the order, and click 'Cancel'. If the order has already shipped, please contact support."
+      }
+    ],
+    "paginationFirst": "First",
+    "paginationBack": "Back",
+    "paginationNext": "Next",
+    "paginationLast": "Last"
+  }
+}
